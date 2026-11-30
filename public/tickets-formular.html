@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tickets buchen – Treffpunkt Adler</title>
+</head>
+<body style="margin:0;background:transparent">
+<p id="ta" style="text-align:center;font-family:Arial,sans-serif;color:#7a7a85;padding:60px 10px">Buchungsformular wird geladen …</p>
+<script>
+/* Treffpunkt Adler – ticketformulier
+   Laadt het formulier anoniem (zonder Google-login) uit het Apps Script.
+   Werkt voor alle bezoekers, ongeacht of en met welk Google-account ze zijn ingelogd.
+   Bestand moet bereikbaar zijn onder https://www.adler-lingenau.com/tickets-formular.html
+   Teksten voor gasten blijven bewust in het Duits (Duitstalige pagina). */
+var API = 'https://script.google.com/macros/s/AKfycbxsPNjpKcPaFUhtH2pFz5O3gqvlKjyMGYmCTFJShSYkNNGRVXH0As2K0PCulFPHfzl6/exec';
+var ev = '';
+try { ev = new URLSearchParams(parent.location.search).get('event') || new URLSearchParams(location.search).get('event') || ''; } catch (e) {}
+fetch(API, { method: 'POST', body: JSON.stringify({ fn: 'page', args: [ev] }) })
+  .then(function (r) { return r.json(); })
+  .then(function (j) { if (!j.ok) throw new Error(j.error); document.open(); document.write(j.data); document.close(); })
+  .catch(function () {
+    document.getElementById('ta').innerHTML = 'Das Buchungsformular konnte gerade nicht geladen werden. ' +
+      'Bitte versuchen Sie es später erneut oder schreiben Sie an ' +
+      '<a href="mailto:info@adler-lingenau.com">info@adler-lingenau.com</a>.';
+  });
+</script>
+</body>
+</html>
