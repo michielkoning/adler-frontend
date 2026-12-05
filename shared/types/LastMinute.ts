@@ -15,7 +15,7 @@ export type LastMinute = {
     price: string
   }[]
   dates: {
-    from?: string
-    until?: string
+    from: string
+    until: string
   }
 }

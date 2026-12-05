@@ -1,75 +1,35 @@
-# Nuxt Minimal Starter
+# Familienhotel Adler
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+This repository contains the public website for Familienhotel Adler in Lingenau, in Austria’s Bregenzerwald region. Guests can browse rooms and rates, explore holiday packages and last-minute offers, and find information about the restaurant, family facilities, and how to get to the hotel.
 
-## Setup
+The site uses Nuxt 4, Vue 3, and TypeScript. It serves German, Dutch, and English under `/de`, `/nl`, and `/en`, with German as the default. It also supports installation as a progressive web app.
 
-Make sure to install dependencies:
+## Local development
+
+Use Node.js 26 and pnpm.
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Open [the local site](http://localhost:3000/de/). Nuxt’s server endpoints fetch content from the hotel’s WordPress REST API at `api.adler-lingenau.com`, so CMS-backed pages need access to that host.
 
-Build the application for production:
+To enable the Google Maps embed locally, set `NUXT_PUBLIC_SCRIPTS_GOOGLE_MAPS_API_KEY` in `.env`.
 
-```bash
-# npm
-npm run build
+## Project structure
 
-# pnpm
-pnpm build
+| Path | Contents |
+| --- | --- |
+| `app/` | Vue pages, components, composables, and styles |
+| `server/api/` | Nuxt endpoints that fetch and shape WordPress content |
+| `server/schemas/` | Zod schemas for validating and transforming API data |
+| `i18n/locales/` | German, Dutch, and English interface translations |
+| `modules/prerender.ts` | Discovery of localized WordPress routes for prerendering |
+| `public/` | Static assets and Netlify redirects |
 
-# yarn
-yarn build
+## Build and deployment
 
-# bun
-bun run build
-```
+Run `pnpm typecheck` to check TypeScript. Use `pnpm build` to create a production build and `pnpm preview` to preview it locally.
 
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Netlify runs `pnpm generate` and publishes `dist`, as configured in `netlify.toml`. Generation fetches routes and content from WordPress to prerender the localized pages.
