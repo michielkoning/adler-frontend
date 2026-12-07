@@ -138,5 +138,9 @@
     "contact": "Kontakt",
     "privacy": "Datenschutzerklärung",
     "lastMinutes": "Last minutes"
+  },
+  "whatsapp": {
+    "label": "Chatten auf WhatsApp", 
+    "message": "Hallo Adler, ich habe eine Frage:"
   }
 }

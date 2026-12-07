@@ -21,6 +21,7 @@ const { address, title } = useAppConfig()
     <div class="contact">
       <contact-phone-number />
       <contact-emailaddress />
+      <contact-whatsapp />
     </div>
 
     <app-button

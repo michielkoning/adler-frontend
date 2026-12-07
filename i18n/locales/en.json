@@ -138,5 +138,9 @@
     "contact": "Contact",
     "privacy": "Privacybeleid",
     "lastMinutes": "Last minutes"
+  },
+  "whatsapp": {
+    "label": "Chat on WhatsApp", 
+    "message": "Hello Adler, I have a question:"
   }
 }
