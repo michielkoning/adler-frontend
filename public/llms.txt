@@ -1,0 +1,35 @@
+# Familienhotel Adler ***S
+
+> Familienhotel Adler is a family hotel and restaurant in Lingenau, in the Bregenzerwald region of Vorarlberg, Austria. The official website covers accommodation, holiday packages, dining, and activities for families.
+
+Address: Hof 43, 6951 Lingenau, Vorarlberg, Austria.
+Phone: +43 5513 63670.
+Email: info@adler-lingenau.com.
+
+The site is available in German, Dutch, and English. Use the current room, offer, and restaurant pages for rates, availability, and opening hours.
+
+## German (Deutsch)
+
+- [Hotel and online booking](https://www.adler-lingenau.com/de/)
+- [Rooms and rates](https://www.adler-lingenau.com/de/zimmer/)
+- [Holiday packages](https://www.adler-lingenau.com/de/arrangements/)
+- [Last-minute offers](https://www.adler-lingenau.com/de/last-minutes/)
+- [Family restaurant](https://www.adler-lingenau.com/de/kinderhotel-bregenzerwald/familienrestaurant/)
+- [Holidays with children](https://www.adler-lingenau.com/de/urlaub-mit-kindern-vorarlberg/)
+- [Contact and directions](https://www.adler-lingenau.com/de/kontakt/)
+
+## Dutch (Nederlands)
+
+- [Hotel and online booking](https://www.adler-lingenau.com/nl/)
+- [Rooms and rates](https://www.adler-lingenau.com/nl/kamers/)
+- [Holiday packages](https://www.adler-lingenau.com/nl/arrangementen/)
+- [Last-minute offers](https://www.adler-lingenau.com/nl/last-minutes/)
+- [Contact and directions](https://www.adler-lingenau.com/nl/contact/)
+
+## English
+
+- [Hotel and online booking](https://www.adler-lingenau.com/en/)
+- [Rooms and rates](https://www.adler-lingenau.com/en/rooms/)
+- [Holiday packages](https://www.adler-lingenau.com/en/arrangements/)
+- [Last-minute offers](https://www.adler-lingenau.com/en/last-minutes/)
+- [Contact and directions](https://www.adler-lingenau.com/en/contact/)
