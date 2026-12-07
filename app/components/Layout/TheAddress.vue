@@ -34,10 +34,6 @@ const { address, title } = useAppConfig()
 </template>
 
 <style lang="css" scoped>
-.btn {
-  margin-block-end: var(--spacing-2);
-}
-
 .address {
   margin-block-end: var(--spacing-2);
 }
