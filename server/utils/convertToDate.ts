@@ -3,5 +3,5 @@ export const convertToDate = (value: string) => {
   if (date.length === 3) {
     return `${Number(date[2])}, ${Number(date[1])}, ${Number(date[0])}`
   }
-  return undefined
+  return value
 }

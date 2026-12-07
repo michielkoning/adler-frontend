@@ -10,7 +10,7 @@ const querySchema = z.object({
   locale: LocaleSchema,
 })
 
-export default defineCachedEventHandler(async (event): Promise<LastMinute[]> => {
+export default defineEventHandler(async (event): Promise<LastMinute[]> => {
   const query = await getValidatedQuery(event, body => parseData(body, querySchema))
 
   const url = getUrl({
@@ -19,8 +19,6 @@ export default defineCachedEventHandler(async (event): Promise<LastMinute[]> => 
     type: 'last_minute',
     fields: ['slug', 'title', 'acf', 'locales', 'service_last_minute'],
     locale: query.locale,
-    orderby: 'menu_order',
-    order: 'asc',
     embedded: true,
   })
 
@@ -53,7 +51,9 @@ export default defineCachedEventHandler(async (event): Promise<LastMinute[]> => 
     }
   })
 
-  return await Promise.all(items)
-}, {
-  maxAge: 60 * 60,
+  const lastMinutes = await Promise.all(items)
+
+  return lastMinutes.sort((a, b) => {
+    return new Date(a.dates.from).getTime() - new Date(b.dates.from).getTime()
+  })
 })
