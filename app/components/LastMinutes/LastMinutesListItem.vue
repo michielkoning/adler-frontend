@@ -1,25 +1,7 @@
 <script lang="ts" setup>
-import type { LastMinute } from '~~/shared/types/LastMinute'
-
 const props = defineProps<LastMinute>()
 
 const id = useId()
-
-const { d } = useI18n()
-
-const formTitle = computed(() => {
-  if (props.dates.from && props.dates.until) {
-    return `${props.room.content.title} 
-    ${d(new Date(props.dates.from), {
-      locale: 'en',
-    })}-${d(new Date(props.dates.until), {
-      locale: 'en',
-    })} (${props.title})`
-  }
-  else {
-    return `${props.room.content.title} (${props.title})`
-  }
-})
 </script>
 
 <template>
@@ -38,43 +20,10 @@ const formTitle = computed(() => {
         sizes="100vw sm:100vw md:33vw lg:33vw xl:400px 2xl:400px"
       />
     </div>
-
-    <dl class="meta-wrapper">
-      <template v-if="dates.from && dates.until">
-        <dt>
-          <app-icon
-            icon="fa6-solid:calendar"
-            class="icon"
-          />
-          <span class="sr-only">{{ $t("date") }}</span>
-        </dt>
-        <dd>
-          {{ $d(new Date(dates.from), "short") }}
-          &dash;
-          {{ $d(new Date(dates.until), "short") }}
-        </dd>
-      </template>
-      <dt>
-        <app-icon
-          icon="fa6-solid:bed"
-          class="icon"
-        />
-        <span class="sr-only">{{ $t("room") }}</span>
-      </dt>
-
-      <dd>
-        <nuxt-link-locale
-          :to="{
-            name: 'rooms-details',
-            params: {
-              slug: room.slug,
-            },
-          }"
-        >
-          {{ room.content.title }}
-        </nuxt-link-locale>
-      </dd>
-    </dl>
+    <last-minutes-intro
+      v-bind="props"
+      class="meta-wrapper"
+    />
     <div class="prices-wrapper">
       <div
         v-if="prices.length"
@@ -144,7 +93,7 @@ const formTitle = computed(() => {
         room: room.content.title,
       })"
     >
-      <form-last-minute :title="formTitle" />
+      <form-last-minute v-bind="props" />
     </app-modal>
   </li>
 </template>

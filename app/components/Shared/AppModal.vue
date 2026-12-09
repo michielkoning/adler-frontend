@@ -103,6 +103,7 @@ button {
 header {
   position: sticky;
   inset-block-start: 0;
+  z-index: 1;
   display: flex;
   gap: var(--spacing-3);
   align-items: start;

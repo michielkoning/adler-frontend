@@ -2,9 +2,7 @@
 import { toTypedSchema } from '@vee-validate/zod'
 import z from 'zod'
 
-const props = defineProps<{
-  title: string
-}>()
+const props = defineProps<LastMinute>()
 
 const { t } = useI18n()
 
@@ -22,10 +20,12 @@ const validationSchema = toTypedSchema(
     totalChildren: z.number().min(1).default(1),
     ageChildren: z.string().default(''),
     remarks: z.string().default(''),
+    room: z.literal(props.room.content.title).default(props.room.content.title),
     title: z.literal(props.title).default(props.title),
+    dateFrom: z.literal(props.dates.from).default(props.dates.from),
+    dateUntil: z.literal(props.dates.until).default(props.dates.until),
   }),
 )
-
 const id = useId()
 </script>
 
@@ -37,10 +37,22 @@ const id = useId()
     :tooldescription="`Request a last minute booking for ${title}.`"
     :btn-text="$t('request')"
   >
+    <last-minutes-intro
+      v-bind="props"
+      class="meta-wrapper"
+    />
     <form-fieldset
       :title="$t('form.formContact')"
       class="personal"
     >
+      <form-input-text
+        name="title"
+        class="name"
+        autocomplete="name"
+        :title="$t('form.name')"
+        toolparamdescription="Name"
+      />
+
       <form-input-text
         name="name"
         class="name"
@@ -145,6 +157,10 @@ const id = useId()
 </template>
 
 <style lang="css" scoped>
+.meta-wrapper {
+  margin-block-end: var(--spacing-4);
+}
+
 @media (--xs) {
   .dates {
     --columns: 2;
