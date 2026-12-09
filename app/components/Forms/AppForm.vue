@@ -58,6 +58,12 @@ const onSubmit = handleSubmit(async () => {
     novalidate
     @submit.prevent="onSubmit"
   >
+    <input
+      type="hidden"
+      name="form-name"
+      :value="name"
+    >
+
     <p>{{ $t("form.intro") }}</p>
     <slot />
     <input
