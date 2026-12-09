@@ -8,22 +8,42 @@ const { t } = useI18n()
 
 const validationSchema = toTypedSchema(
   z.object({
-    name: z.string().min(1, { error: t('form.error.required') }).default(''),
-    address: z.string().min(1, { error: t('form.error.required') }).default(''),
-    zipcode: z.string().min(1, { error: t('form.error.required') }).default(''),
-    city: z.string().min(1, { error: t('form.error.required') }).default(''),
-    country: z.string().min(1, { error: t('form.error.required') }).default(''),
-    phone: z.string().min(1, { error: t('form.error.required') }).default(''),
+    name: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
+    address: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
+    zipcode: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
+    city: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
+    country: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
+    phone: z
+      .string()
+      .min(1, { error: t('form.error.required') })
+      .default(''),
     email: z.email({ error: t('form.error.email.incorrect') }).default(''),
     totalRooms: z.number().min(1).default(1),
     totalAdults: z.number().min(1).default(1),
     totalChildren: z.number().min(1).default(1),
     ageChildren: z.string().default(''),
     remarks: z.string().default(''),
-    title: z.literal(props.title).default(props.title),
-    room: z.literal(props.room.content.title).default(props.room.content.title),
-    dateFrom: z.literal(props.dates.from).default(props.dates.from),
-    dateUntil: z.literal(props.dates.until).default(props.dates.until),
+    lastMinutesTitle: z.literal(props.title).default(props.title),
+    lastMinutesRoom: z
+      .literal(props.room.content.title)
+      .default(props.room.content.title),
+    lastMinutesDateFrom: z.literal(props.dates.from).default(props.dates.from),
+    lastMinutesDateUntil: z.literal(props.dates.until).default(props.dates.until),
   }),
 )
 const id = useId()
@@ -39,23 +59,23 @@ const id = useId()
   >
     <input
       type="hidden"
-      name="title"
+      name="lastMinutesTitle"
       :value="title"
     >
     <input
       type="hidden"
-      name="room"
+      name="lastMinutesRoom"
       :value="room.content.title"
     >
     <input
       type="hidden"
-      name="dateFrom"
-      :value=" $d(new Date(dates.from), 'short')"
+      name="lastMinutesDateFrom"
+      :value="$d(new Date(dates.from), 'short')"
     >
     <input
       type="hidden"
-      name="dateUntil"
-      :value=" $d(new Date(dates.until), 'short')"
+      name="lastMinutesDateUntil"
+      :value="$d(new Date(dates.until), 'short')"
     >
     <last-minutes-intro
       v-bind="props"
