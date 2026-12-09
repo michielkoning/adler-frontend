@@ -57,26 +57,6 @@ const id = useId()
     :tooldescription="`Request a last minute booking for ${title}.`"
     :btn-text="$t('request')"
   >
-    <input
-      type="hidden"
-      name="lastMinutesTitle"
-      :value="title"
-    >
-    <input
-      type="hidden"
-      name="lastMinutesRoom"
-      :value="room.content.title"
-    >
-    <input
-      type="hidden"
-      name="lastMinutesDateFrom"
-      :value="$d(new Date(dates.from), 'short')"
-    >
-    <input
-      type="hidden"
-      name="lastMinutesDateUntil"
-      :value="$d(new Date(dates.until), 'short')"
-    >
     <last-minutes-intro
       v-bind="props"
       class="meta-wrapper"
