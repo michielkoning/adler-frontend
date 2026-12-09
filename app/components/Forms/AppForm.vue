@@ -29,11 +29,11 @@ const onSubmit = handleSubmit(async () => {
     headers: {
       'Content-Type': 'application/x-www-form-urlencoded',
     },
-    body: {
+    body: new URLSearchParams({
       ...values,
       'form-name': props.name,
       'page': url.href,
-    },
+    }).toString(),
   }).then(() => {
     status.value = 'success'
   }).catch(() => {
