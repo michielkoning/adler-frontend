@@ -20,8 +20,8 @@ const validationSchema = toTypedSchema(
     totalChildren: z.number().min(1).default(1),
     ageChildren: z.string().default(''),
     remarks: z.string().default(''),
-    room: z.literal(props.room.content.title).default(props.room.content.title),
     title: z.literal(props.title).default(props.title),
+    room: z.literal(props.room.content.title).default(props.room.content.title),
     dateFrom: z.literal(props.dates.from).default(props.dates.from),
     dateUntil: z.literal(props.dates.until).default(props.dates.until),
   }),
@@ -37,6 +37,26 @@ const id = useId()
     :tooldescription="`Request a last minute booking for ${title}.`"
     :btn-text="$t('request')"
   >
+    <input
+      type="hidden"
+      name="title"
+      :value="title"
+    >
+    <input
+      type="hidden"
+      name="room"
+      :value="room.content.title"
+    >
+    <input
+      type="hidden"
+      name="dateFrom"
+      :value=" $d(new Date(dates.from), 'short')"
+    >
+    <input
+      type="hidden"
+      name="dateUntil"
+      :value=" $d(new Date(dates.until), 'short')"
+    >
     <last-minutes-intro
       v-bind="props"
       class="meta-wrapper"
