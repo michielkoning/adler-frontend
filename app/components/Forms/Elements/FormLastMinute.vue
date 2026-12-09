@@ -46,14 +46,6 @@ const id = useId()
       class="personal"
     >
       <form-input-text
-        name="title"
-        class="name"
-        autocomplete="name"
-        :title="$t('form.name')"
-        toolparamdescription="Name"
-      />
-
-      <form-input-text
         name="name"
         class="name"
         autocomplete="name"
