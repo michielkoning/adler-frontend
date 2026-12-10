@@ -82,14 +82,6 @@ const { closeMobileMenu } = useMenu()
     }
   }
 
-  .btn-book-now {
-    display: none;
-
-    @media (--navigation-lg) {
-      display: block;
-    }
-  }
-
   .contact-item {
     @media (--navigation-md) {
       transform: translateY(0.15em);
