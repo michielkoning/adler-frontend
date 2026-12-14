@@ -35,7 +35,6 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    Permissions-Policy = "interest-cohort=()"
     X-Frame-Options = "SAMEORIGIN"
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "no-referrer"
