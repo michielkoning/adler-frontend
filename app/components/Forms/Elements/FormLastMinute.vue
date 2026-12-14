@@ -6,8 +6,8 @@ const props = defineProps<LastMinute>()
 
 const { t } = useI18n()
 
-const lastMinutePrices = props.prices.map(price => price.price).join(' - ')
-const lastMinuteAdults = props.prices.map(price => `${price.kids} Kinder ${price.adults} Erwachsene`).join(' - ')
+const lastMinutesPrice = props.prices.map(price => price.price).join(' - ')
+const lastMinutesAdults = props.prices.map(price => `${price.kids} Kinder ${price.adults} Erwachsene`).join(' - ')
 
 const validationSchema = toTypedSchema(
   z.object({
@@ -47,8 +47,8 @@ const validationSchema = toTypedSchema(
       .default(props.room.content.title),
     lastMinutesDateFrom: z.literal(props.dates.from).default(props.dates.from),
     lastMinutesDateUntil: z.literal(props.dates.until).default(props.dates.until),
-    lastMinutesPrice: z.literal(lastMinutePrices).default(lastMinutePrices),
-    lastMinutesAdults: z.literal(lastMinuteAdults).default(lastMinuteAdults),
+    lastMinutesPrice: z.literal(lastMinutesPrice).default(lastMinutesPrice),
+    lastMinutesAdults: z.literal(lastMinutesAdults).default(lastMinutesAdults),
   }),
 )
 const id = useId()
