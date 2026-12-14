@@ -47,7 +47,7 @@ const validationSchema = toTypedSchema(
       .default(props.room.content.title),
     lastMinutesDateFrom: z.literal(props.dates.from).default(props.dates.from),
     lastMinutesDateUntil: z.literal(props.dates.until).default(props.dates.until),
-    lastMinutesPrices: z.literal(lastMinutePrices).default(lastMinutePrices),
+    lastMinutesPrice: z.literal(lastMinutePrices).default(lastMinutePrices),
     lastMinutesAdults: z.literal(lastMinuteAdults).default(lastMinuteAdults),
   }),
 )
