@@ -29,7 +29,7 @@ if (error.value) {
         </dd>
       </template>
       <dt class="public-holidays">
-        Feestdagen
+        {{ $t('publicHolidays') }}
       </dt>
       <dd
         class="value public-holidays"

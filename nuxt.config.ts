@@ -21,9 +21,6 @@ const settings = {
     province: 'Bregenzerwald',
     phoneNumber: '+43-(0)5513-63670',
     emailAddress: 'info@adler-lingenau.com',
-    longitude: 47.450565,
-    latitude: 9.922004,
-    directionsUrl: 'https://www.google.com/maps?daddr=Hof%2043%20Lingenau',
   },
 }
 
@@ -226,6 +223,7 @@ export default defineNuxtConfig({
     strategy: 'prefix',
     experimental: {
       strictSeo: true,
+      typedOptionsAndMessages: 'default',
     },
     defaultLocale: 'de',
     baseUrl: settings.baseUrl,
@@ -421,6 +419,7 @@ export default defineNuxtConfig({
   scripts: {
     privacy: true,
     registry: {
+      googleMaps: process.env.NUXT_PUBLIC_SCRIPTS_GOOGLE_MAPS_API_KEY ? { trigger: false } : false,
       metaPixel: {
         id: '1232005826842948',
         trigger: 'onNuxtReady',

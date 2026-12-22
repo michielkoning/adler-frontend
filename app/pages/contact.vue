@@ -29,12 +29,12 @@ useSeo(data.value?.seo)
     v-if="data"
     v-bind="data.content"
   >
-    <!-- <block-map /> -->
     <div class="wrapper">
       <the-address />
       <opening-times />
       <social-media-links />
     </div>
+    <block-map />
     <template #sidebar>
       <sidebar-item-section :title="$t('form.formContact')">
         <form-contact />

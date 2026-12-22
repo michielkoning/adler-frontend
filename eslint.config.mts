@@ -1,8 +1,22 @@
+import vueI18n from '@intlify/eslint-plugin-vue-i18n'
 import eslintPluginVue from 'eslint-plugin-vue'
 import withNuxt from './.nuxt/eslint.config.mjs'
 
 export default withNuxt([
   ...eslintPluginVue.configs['flat/recommended'],
+  {
+    files: ['app/**/*.{ts,vue}'],
+    plugins: { '@intlify/vue-i18n': vueI18n },
+    settings: {
+      'vue-i18n': {
+        localeDir: './i18n/locales/*.json',
+        messageSyntaxVersion: '^11.0.0',
+      },
+    },
+    rules: {
+      '@intlify/vue-i18n/no-missing-keys': 'error',
+    },
+  },
   {
     files: ['app/layouts/*.vue', 'app/pages/**/*.vue', 'app/error.vue'],
     rules: {
