@@ -9,7 +9,7 @@
       aria-live="polite"
       role="region"
     >
-      {{ $t("title") }}
+      {{ $t("loading") }}
     </span>
   </div>
 </template>
