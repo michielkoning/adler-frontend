@@ -6,12 +6,12 @@ const { t } = useI18n()
 
 const validationSchema = toTypedSchema(
   z.object({
-    email: z.email({ error: t('formErrorEmailIncorrect') }).default(''),
+    email: z.email({ error: t('errorEmailIncorrect') }).default(''),
     phone: z
       .string().default(''),
     message: z
       .string()
-      .min(1, { error: t('formErrorRequired') }).default(''),
+      .min(1, { error: t('errorRequired') }).default(''),
   }),
 )
 </script>
@@ -23,17 +23,17 @@ const validationSchema = toTypedSchema(
     toolname="contact"
     tooldescription="Submit a question"
   >
-    <form-fieldset :title="$t('formContact')">
+    <form-fieldset :title="$t('contact')">
       <form-input-text
         name="name"
         toolparamdescription="Name"
-        :title="$t('formName')"
+        :title="$t('name')"
         autocomplete="name"
       />
 
       <form-input-text
         name="email"
-        :title="$t('formEmail')"
+        :title="$t('email')"
         type="email"
         toolparamdescription="Email address"
         autocomplete="email"
@@ -41,14 +41,14 @@ const validationSchema = toTypedSchema(
       <form-input-text
         name="phone"
         toolparamdescription="Phone number"
-        :title="$t('formPhoneNumber')"
+        :title="$t('phoneNumber')"
         type="tel"
         autocomplete="tel"
       />
       <form-textarea
         toolparamdescription="Message"
         name="message"
-        :title="$t('formMessage')"
+        :title="$t('message')"
         rows="4"
       />
     </form-fieldset>

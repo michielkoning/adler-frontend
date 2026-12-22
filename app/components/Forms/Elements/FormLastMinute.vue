@@ -13,29 +13,29 @@ const validationSchema = toTypedSchema(
   z.object({
     name: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
     address: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
     zipcode: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
     city: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
     country: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
     phone: z
       .string()
-      .min(1, { error: t('formErrorRequired') })
+      .min(1, { error: t('errorRequired') })
       .default(''),
-    email: z.email({ error: t('formErrorEmailIncorrect') }).default(''),
+    email: z.email({ error: t('errorEmailIncorrect') }).default(''),
     totalRooms: z.number().min(1).default(1),
     totalAdults: z.number().min(1).default(1),
     totalChildren: z.number().min(1).default(1),
@@ -67,21 +67,21 @@ const id = useId()
       class="meta-wrapper"
     />
     <form-fieldset
-      :title="$t('formContact')"
+      :title="$t('contact')"
       class="personal"
     >
       <form-input-text
         name="name"
         class="name"
         autocomplete="name"
-        :title="$t('formName')"
+        :title="$t('name')"
         toolparamdescription="Name"
       />
       <form-input-text
         name="address"
         class="address"
         autocomplete="street-address"
-        :title="$t('formAddress')"
+        :title="$t('address')"
         toolparamdescription="Address"
       />
 
@@ -89,7 +89,7 @@ const id = useId()
         name="zipcode"
         class="zipcode"
         autocomplete="postal-code"
-        :title="$t('formZipcode')"
+        :title="$t('zipcode')"
         toolparamdescription="Zipcode"
       />
 
@@ -97,7 +97,7 @@ const id = useId()
         name="city"
         class="city"
         autocomplete="address-level2"
-        :title="$t('formCity')"
+        :title="$t('city')"
         toolparamdescription="City"
       />
 
@@ -105,7 +105,7 @@ const id = useId()
         name="country"
         class="country"
         autocomplete="country"
-        :title="$t('formCountry')"
+        :title="$t('country')"
         toolparamdescription="Country"
       />
 
@@ -114,7 +114,7 @@ const id = useId()
         name="phone"
         class="phone-number"
         autocomplete="tel"
-        :title="$t('formPhoneNumber')"
+        :title="$t('phoneNumber')"
         toolparamdescription="Phone number"
       />
 
@@ -123,7 +123,7 @@ const id = useId()
         type="email"
         class="email"
         autocomplete="email"
-        :title="$t('formEmail')"
+        :title="$t('email')"
         toolparamdescription="Email address"
       />
     </form-fieldset>
@@ -136,7 +136,7 @@ const id = useId()
         type="number"
         name="totalRooms"
         class="date"
-        :title="$t('formTotalRooms')"
+        :title="$t('totalRooms')"
         toolparamdescription="Number of rooms"
       />
 
@@ -144,20 +144,20 @@ const id = useId()
         type="number"
         name="totalAdults"
         class="date"
-        :title="$t('formTotalAdults')"
+        :title="$t('totalAdults')"
         toolparamdescription="Number of adults"
       />
 
       <form-input-text
         type="number"
         name="totalChildren"
-        :title="$t('formTotalChildren')"
+        :title="$t('totalChildren')"
         toolparamdescription="Number of kids"
       />
 
       <form-input-text
         name="ageChildren"
-        :title="$t('formAgeChildren')"
+        :title="$t('ageChildren')"
         toolparamdescription="Age of kids"
       />
     </form-fieldset>
@@ -165,7 +165,7 @@ const id = useId()
     <form-fieldset :title="$t('remarks')">
       <form-textarea
         name="remarks"
-        :title="$t('formRemarks')"
+        :title="$t('remarksLabel')"
         toolparamdescription="Remarkt"
         rows="4"
       />
