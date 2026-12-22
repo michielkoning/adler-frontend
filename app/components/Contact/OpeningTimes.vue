@@ -15,7 +15,7 @@ if (error.value) {
         :key="`day-${index}`"
       >
         <dt>
-          {{ $t(`openingTimes.${index}`) }}
+          {{ $t(index) }}
         </dt>
         <dd>
           <span
@@ -29,7 +29,7 @@ if (error.value) {
         </dd>
       </template>
       <dt class="public-holidays">
-        Feestdagen
+        {{ $t('publicHolidays') }}
       </dt>
       <dd
         class="value public-holidays"

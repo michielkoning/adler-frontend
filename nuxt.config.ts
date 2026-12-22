@@ -226,6 +226,7 @@ export default defineNuxtConfig({
     strategy: 'prefix',
     experimental: {
       strictSeo: true,
+      typedOptionsAndMessages: 'default',
     },
     defaultLocale: 'de',
     baseUrl: settings.baseUrl,

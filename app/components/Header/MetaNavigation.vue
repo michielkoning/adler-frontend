@@ -4,14 +4,14 @@ const { closeMobileMenu } = useMenu()
 
 <template>
   <nav
-    :aria-label="$t('metaNavigationTitle')"
+    :aria-label="$t('contactAndLanguage')"
     class="meta-navigation"
   >
     <h2
       id="secondary-menu-title"
       class="sr-only"
     >
-      {{ $t("metaNavigationTitle") }}
+      {{ $t("contactAndLanguage") }}
     </h2>
 
     <div class="contact">
@@ -22,7 +22,7 @@ const { closeMobileMenu } = useMenu()
     <language-switcher class="language-switcher" />
     <div class="buttons">
       <app-button
-        :title="$t('pages.lastMinutes')"
+        :title="$t('lastMinutes')"
         :to="{
           name: 'last-minutes',
         }"
