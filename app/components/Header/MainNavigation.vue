@@ -54,7 +54,7 @@ watch(menuIsOpen, (value) => {
       <ul>
         <menu-item
           :id="1"
-          :title="$t('pagesHome')"
+          :title="$t('home')"
           class="menu-item-page"
           :link="$localeRoute({
             name: 'index',
@@ -68,7 +68,7 @@ watch(menuIsOpen, (value) => {
         />
         <menu-item
           :id="2"
-          :title="$t('pagesContact')"
+          :title="$t('contact')"
           class="menu-item-page"
 
           :link="$localeRoute({
@@ -77,7 +77,7 @@ watch(menuIsOpen, (value) => {
         />
         <menu-item
           :id="3"
-          :title="$t('pagesLastMinutes')"
+          :title="$t('lastMinutes')"
 
           class="menu-item-page"
           :link="$localeRoute({

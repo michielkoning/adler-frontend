@@ -10,19 +10,19 @@ const { t } = useI18n()
 
 const validationSchema = toTypedSchema(
   z.object({
-    name: z.string().min(1, { error: t('errorRequired') }).default(''),
-    address: z.string().min(1, { error: t('errorRequired') }).default(''),
-    zipcode: z.string().min(1, { error: t('errorRequired') }).default(''),
-    city: z.string().min(1, { error: t('errorRequired') }).default(''),
-    country: z.string().min(1, { error: t('errorRequired') }).default(''),
-    phone: z.string().min(1, { error: t('errorRequired') }).default(''),
-    email: z.email({ error: t('errorEmailIncorrect') }).default(''),
+    name: z.string().min(1, { error: t('requiredField') }).default(''),
+    address: z.string().min(1, { error: t('requiredField') }).default(''),
+    zipcode: z.string().min(1, { error: t('requiredField') }).default(''),
+    city: z.string().min(1, { error: t('requiredField') }).default(''),
+    country: z.string().min(1, { error: t('requiredField') }).default(''),
+    phone: z.string().min(1, { error: t('requiredField') }).default(''),
+    email: z.email({ error: t('invalidEmail') }).default(''),
     totalRooms: z.number().min(1).default(1),
     totalAdults: z.number().min(1).default(1),
     totalChildren: z.number().min(1).default(1),
     ageChildren: z.string().default(''),
-    dateArrival: z.string().min(1, { error: t('errorRequired') }).default(''),
-    dateDeparture: z.string().min(1, { error: t('errorRequired') }).default(''),
+    dateArrival: z.string().min(1, { error: t('requiredField') }).default(''),
+    dateDeparture: z.string().min(1, { error: t('requiredField') }).default(''),
     remarks: z.string().default(''),
     title: z.literal(props.title).default(props.title),
   }),
@@ -40,7 +40,7 @@ const id = useId()
     :btn-text="$t('request')"
   >
     <form-fieldset
-      :title="$t('contact')"
+      :title="$t('contactUs')"
       class="personal"
     >
       <form-input-text

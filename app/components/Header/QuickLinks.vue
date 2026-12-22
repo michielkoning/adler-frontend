@@ -5,38 +5,38 @@
     <ul class="list">
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'index' }">
-          {{ $t(`pagesHome`) }}
+          {{ $t(`home`) }}
         </nuxt-link-locale>
       </li>
 
       <li class="list-item">
         <nuxt-link-locale :to="'/kinderhotel-bregenzerwald'">
-          {{ $t(`pagesHotel`) }}
+          {{ $t(`hotel`) }}
         </nuxt-link-locale>
       </li>
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'arrangements-list' }">
-          {{ $t(`pagesArrangements`) }}
+          {{ $t(`arrangements`) }}
         </nuxt-link-locale>
       </li>
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'rooms-list' }">
-          {{ $t(`pagesRooms`) }}
+          {{ $t(`rooms`) }}
         </nuxt-link-locale>
       </li>
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'posts-list' }">
-          {{ $t(`pagesPosts`) }}
+          {{ $t(`posts`) }}
         </nuxt-link-locale>
       </li>
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'contact' }">
-          {{ $t(`pagesContact`) }}
+          {{ $t(`contact`) }}
         </nuxt-link-locale>
       </li>
       <li class="list-item">
         <nuxt-link-locale :to="{ name: 'privacy' }">
-          {{ $t(`pagesPrivacy`) }}
+          {{ $t(`privacy`) }}
         </nuxt-link-locale>
       </li>
     </ul>

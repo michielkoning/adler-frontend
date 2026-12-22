@@ -13,29 +13,29 @@ const validationSchema = toTypedSchema(
   z.object({
     name: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
     address: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
     zipcode: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
     city: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
     country: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
     phone: z
       .string()
-      .min(1, { error: t('errorRequired') })
+      .min(1, { error: t('requiredField') })
       .default(''),
-    email: z.email({ error: t('errorEmailIncorrect') }).default(''),
+    email: z.email({ error: t('invalidEmail') }).default(''),
     totalRooms: z.number().min(1).default(1),
     totalAdults: z.number().min(1).default(1),
     totalChildren: z.number().min(1).default(1),
@@ -67,7 +67,7 @@ const id = useId()
       class="meta-wrapper"
     />
     <form-fieldset
-      :title="$t('contact')"
+      :title="$t('contactUs')"
       class="personal"
     >
       <form-input-text

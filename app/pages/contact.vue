@@ -36,7 +36,7 @@ useSeo(data.value?.seo)
       <social-media-links />
     </div>
     <template #sidebar>
-      <sidebar-item-section :title="$t('contact')">
+      <sidebar-item-section :title="$t('contactUs')">
         <form-contact />
       </sidebar-item-section>
     </template>

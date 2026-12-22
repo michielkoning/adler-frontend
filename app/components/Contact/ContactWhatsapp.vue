@@ -1,11 +1,11 @@
 <template>
   <nuxt-link
-    :to="`https://wa.me/436805558039?text=${encodeURIComponent($t('whatsappMessage'))}`"
+    :to="`https://wa.me/436805558039?text=${encodeURIComponent($t('questionGreeting'))}`"
     target="_blank"
     :external="true"
   >
     <app-icon icon="adler:whatsapp" />
-    {{ $t('whatsappLabel') }}
+    {{ $t('chatOnWhatsApp') }}
   </nuxt-link>
 </template>
 

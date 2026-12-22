@@ -18,7 +18,7 @@ const { data } = await useFetch('/api/lastMinutes', {
         id="arrangements-highlights-title"
         class="title"
       >
-        {{ $t("lastMinutesTitle") }}
+        {{ $t("ourLastMinutes") }}
       </h1>
       <template v-if="data">
         <last-minutes-list
@@ -29,7 +29,7 @@ const { data } = await useFetch('/api/lastMinutes', {
           v-else
           class="text"
         >
-          {{ $t("lastMinutesNoResults") }}
+          {{ $t("noLastMinuteOffers") }}
         </p>
       </template>
     </center-wrapper>
