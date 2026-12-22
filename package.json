@@ -13,7 +13,9 @@
     "postinstall": "nuxt prepare",
     "lint": "pnpm lint:js && pnpm lint:css",
     "lint:js": "eslint . --fix",
+    "lint:js:check": "eslint .",
     "lint:css": "stylelint \"**/*.{css,vue}\" --fix",
+    "lint:css:check": "stylelint \"**/*.{css,vue}\"",
     "typecheck": "nuxt typecheck",
     "generate-pwa-assets": "pwa-assets-generator"
   },
