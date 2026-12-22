@@ -10,19 +10,19 @@ const { t } = useI18n()
 
 const validationSchema = toTypedSchema(
   z.object({
-    name: z.string().min(1, { error: t('form.error.required') }).default(''),
-    address: z.string().min(1, { error: t('form.error.required') }).default(''),
-    zipcode: z.string().min(1, { error: t('form.error.required') }).default(''),
-    city: z.string().min(1, { error: t('form.error.required') }).default(''),
-    country: z.string().min(1, { error: t('form.error.required') }).default(''),
-    phone: z.string().min(1, { error: t('form.error.required') }).default(''),
-    email: z.email({ error: t('form.error.email.incorrect') }).default(''),
+    name: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    address: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    zipcode: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    city: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    country: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    phone: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    email: z.email({ error: t('formErrorEmailIncorrect') }).default(''),
     totalRooms: z.number().min(1).default(1),
     totalAdults: z.number().min(1).default(1),
     totalChildren: z.number().min(1).default(1),
     ageChildren: z.string().default(''),
-    dateArrival: z.string().min(1, { error: t('form.error.required') }).default(''),
-    dateDeparture: z.string().min(1, { error: t('form.error.required') }).default(''),
+    dateArrival: z.string().min(1, { error: t('formErrorRequired') }).default(''),
+    dateDeparture: z.string().min(1, { error: t('formErrorRequired') }).default(''),
     remarks: z.string().default(''),
     title: z.literal(props.title).default(props.title),
   }),
@@ -40,21 +40,21 @@ const id = useId()
     :btn-text="$t('request')"
   >
     <form-fieldset
-      :title="$t('form.formContact')"
+      :title="$t('formContact')"
       class="personal"
     >
       <form-input-text
         name="name"
         class="name"
         autocomplete="name"
-        :title="$t('form.name')"
+        :title="$t('formName')"
         toolparamdescription="Name"
       />
       <form-input-text
         name="address"
         class="address"
         autocomplete="street-address"
-        :title="$t('form.address')"
+        :title="$t('formAddress')"
         toolparamdescription="Address"
       />
 
@@ -62,7 +62,7 @@ const id = useId()
         name="zipcode"
         class="zipcode"
         autocomplete="postal-code"
-        :title="$t('form.zipcode')"
+        :title="$t('formZipcode')"
         toolparamdescription="Zipcode"
       />
 
@@ -70,7 +70,7 @@ const id = useId()
         name="city"
         class="city"
         autocomplete="address-level2"
-        :title="$t('form.city')"
+        :title="$t('formCity')"
         toolparamdescription="City"
       />
 
@@ -78,7 +78,7 @@ const id = useId()
         name="country"
         class="country"
         autocomplete="country"
-        :title="$t('form.country')"
+        :title="$t('formCountry')"
         toolparamdescription="Country"
       />
 
@@ -87,7 +87,7 @@ const id = useId()
         name="phone"
         class="phone-number"
         autocomplete="tel"
-        :title="$t('form.phoneNumber')"
+        :title="$t('formPhoneNumber')"
         toolparamdescription="Phone number"
       />
 
@@ -96,7 +96,7 @@ const id = useId()
         type="email"
         class="email"
         autocomplete="email"
-        :title="$t('form.email')"
+        :title="$t('formEmail')"
         toolparamdescription="Email address"
       />
     </form-fieldset>
@@ -109,26 +109,26 @@ const id = useId()
         type="number"
         name="totalRooms"
         class="date"
-        :title="$t('form.totalRooms')"
+        :title="$t('formTotalRooms')"
         toolparamdescription="Number of rooms"
       />
       <form-input-text
         type="number"
         name="totalAdults"
-        :title="$t('form.totalAdults')"
+        :title="$t('formTotalAdults')"
         toolparamdescription="Number of adults"
       />
 
       <form-input-text
         type="number"
         name="totalChildren"
-        :title="$t('form.totalChildren')"
+        :title="$t('formTotalChildren')"
         toolparamdescription="Number of kids"
       />
 
       <form-input-text
         name="ageChildren"
-        :title="$t('form.ageChildren')"
+        :title="$t('formAgeChildren')"
         toolparamdescription="Age of kids"
       />
     </form-fieldset>
@@ -139,20 +139,20 @@ const id = useId()
       <form-input-text
         name="dateArrival"
         type="date"
-        :title="$t('form.dateArrival')"
+        :title="$t('formDateArrival')"
         toolparamdescription="Date of arrival"
       />
       <form-input-text
         name="dateDeparture"
         type="date"
-        :title="$t('form.dateDeparture')"
+        :title="$t('formDateDeparture')"
         toolparamdescription="Date of departure"
       />
     </form-fieldset>
     <form-fieldset :title="$t('remarks')">
       <form-textarea
         name="remarks"
-        :title="$t('form.remarks')"
+        :title="$t('formRemarks')"
         toolparamdescription="Remarks"
         rows="4"
       />

@@ -22,7 +22,7 @@ const { closeMobileMenu } = useMenu()
     <language-switcher class="language-switcher" />
     <div class="buttons">
       <app-button
-        :title="$t('pages.lastMinutes')"
+        :title="$t('pagesLastMinutes')"
         :to="{
           name: 'last-minutes',
         }"

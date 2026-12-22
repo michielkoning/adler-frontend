@@ -15,7 +15,7 @@ if (error.value) {
         :key="`day-${index}`"
       >
         <dt>
-          {{ $t(`openingTimes.${index}`) }}
+          {{ $t(index) }}
         </dt>
         <dd>
           <span

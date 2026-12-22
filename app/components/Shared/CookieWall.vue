@@ -21,7 +21,7 @@ const localePath = useLocalePath()
     <center-wrapper>
       <div class="wrapper">
         <div class="text">
-          {{ $t("cookieWall.part1") }}
+          {{ $t("cookieWallPart1") }}
           <nuxt-link
             :to="
               localePath({
@@ -30,7 +30,7 @@ const localePath = useLocalePath()
             "
             class="link"
           >
-            {{ $t("cookieWall.part2") }} </nuxt-link>.
+            {{ $t("cookieWallPart2") }} </nuxt-link>.
         </div>
         <app-button
           size="small"

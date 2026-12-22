@@ -44,7 +44,7 @@ const onSubmit = handleSubmit(async () => {
 
 <template>
   <p v-if="status === 'success'">
-    {{ $t("form.success") }}
+    {{ $t("formSuccess") }}
   </p>
   <form
     v-else
@@ -64,18 +64,18 @@ const onSubmit = handleSubmit(async () => {
       :value="name"
     >
 
-    <p>{{ $t("form.intro") }}</p>
+    <p>{{ $t("formIntro") }}</p>
     <slot />
     <input
       id="bot-field"
-      :title="$t('form.botField')"
+      :title="$t('formBotField')"
       class="bot-field"
     >
     <app-button
       type="submit"
       :is-full-width="true"
       class="btn"
-      :title="btnText ?? $t('form.submit')"
+      :title="btnText ?? $t('formSubmit')"
       size="large"
     />
   </form>
