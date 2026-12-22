@@ -33,7 +33,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
     "nuxt": "^4.7.1",
-    "nuxt-schema-org": "^6.4.3",
+    "nuxt-schema-org": "^7.2.0",
     "nuxt-svgo": "^5.3.6",
     "postcss-custom-media-generator": "^1.1.0",
     "postcss-html": "^2.0.1",
