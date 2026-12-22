@@ -15,11 +15,7 @@ pnpm dev
 
 Open [the local site](http://localhost:3000/de/). Nuxt’s server endpoints fetch content from the hotel’s WordPress REST API at `api.adler-lingenau.com`, so CMS-backed pages need access to that host.
 
-To enable the Google Maps embed locally, set `NUXT_PUBLIC_SCRIPTS_GOOGLE_MAPS_API_KEY` in `.env`. Use a Google Cloud project with billing and the Maps JavaScript API enabled. The contact page loads the map on request. The directions link also works without a key.
-
-Set `NUXT_SCRIPTS_PROXY_SECRET` in the server environment for Nuxt Scripts proxy signature verification. Keep it out of public runtime config and version control.
-
-Nuxt generates translation types from German during development. Run `pnpm exec eslint app` to catch unknown literal translation keys in scripts and templates. Keep dynamic keys and nested messages in sync across all three locale files.
+To enable the Google Maps embed locally, set `NUXT_PUBLIC_SCRIPTS_GOOGLE_MAPS_API_KEY` in `.env`.
 
 ## Project structure
 
