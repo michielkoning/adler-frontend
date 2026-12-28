@@ -12,8 +12,11 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "lint": "pnpm lint:js && pnpm lint:css",
+    "lint:check": "pnpm run lint:js:check && pnpm run lint:css:check",
     "lint:js": "eslint . --fix",
+    "lint:js:check": "eslint .",
     "lint:css": "stylelint \"**/*.{css,vue}\" --fix",
+    "lint:css:check": "stylelint \"**/*.{css,vue}\"",
     "typecheck": "nuxt typecheck",
     "generate-pwa-assets": "pwa-assets-generator"
   },
